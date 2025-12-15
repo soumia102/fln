@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حزب جبهة التحرير الوطني - محافظة الطارف - الانخراط الإلكتروني</title>
+    <meta name="description" content="الموقع الرسمي للانخراط في حزب جبهة التحرير الوطني - محافظة الطارف">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#006633",
+                        secondary: "#CC0000",
+                        accent: "#FFCC00"
+                    },
+                    fontFamily: {
+                        'arabic': ['"Noto Sans Arabic"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans Arabic', sans-serif;
+        }
+        
+        .hero-bg {
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOLf3oz7WXiDuTyMIV9LBLjAtZIjM6i4N10A&s');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        .hero-overlay {
+            background: linear-gradient(to right, rgba(0, 102, 51, 0.9), rgba(0, 102, 51, 0.7));
+        }
+        
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            border-color: #006633;
+            box-shadow: 0 0 0 3px rgba(0, 102, 51, 0.1);
+        }
+        
+        .required::after {
+            content: " *";
+            color: #CC0000;
+        }
+        
+        .membership-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            border: 2px solid #006633;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 102, 51, 0.1);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-800">
+    <!-- Header Section -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <!-- Logo and Party Name -->
+                <div class="flex items-center space-x-4 space-x-reverse mb-4 md:mb-0">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center">
+                        <img src="https://fln.dz/wp-content/uploads/2022/09/logo-fln.png" 
+                             alt="شعار حزب جبهة التحرير الوطني" 
+                             class="w-12 h-12 object-contain">
+                    </div>
+                    <div>
+                        <h1 class="text-xl md:text-2xl font-bold text-primary">
+                            حزب جبهة التحرير الوطني
+                        </h1>
+                        <p class="text-gray-600">محافظة الطارف</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="flex flex-col space-y-2">
+                    <a href="mailto:eltarffln@gmail.com" 
+                       class="flex items-center space-x-2 space-x-reverse text-gray-700 hover:text-primary transition-colors">
+                        <i class="fas fa-envelope"></i>
+                        <span>eltarffln@gmail.com</span>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61561485430400" 
+                       target="_blank"
+                       class="flex items-center space-x-2 space-x-reverse text-gray-700 hover:text-primary transition-colors">
+                        <i class="fab fa-facebook"></i>
+                        <span>https://www.facebook.com/profile.php?id=61561485430400</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero-bg">
+        <div class="hero-overlay">
+            <div class="container mx-auto px-4 py-16 md:py-24">
+                <div class="max-w-3xl mx-auto text-center text-white">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">عن الحزب</h2>
+                    <p class="text-lg md:text-xl leading-relaxed">
+                        حزب جبهة التحرير الوطني (FLN) هو حزب سياسي جزائري تأسس كجناح سياسي لجيش التحرير الوطني خلال ثورة التحرير ضد الاستعمار الفرنسي، وهو يمثل القوة السياسية الأكبر في الجزائر ويرتكز على مبادئ بيان أول نوفمبر 1954، مع العمل على تحقيق الديمقراطية والعدالة الاجتماعية وحماية الثوابت الوطنية، ويُعرف بأنه القوة السياسية الأولى في البلاد ويحافظ على مكانته عبر مختلف المجالس المنتخبة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Announcement Section -->
+        <div class="bg-white rounded-lg shadow-lg p-6 mb-8">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-primary mb-4">
+                    يُعلن حزب جبهة التحرير الوطني – محافظة الطارف
+                </h2>
+                <p class="text-lg text-gray-700 mb-6">
+                    عن فتح باب الانخراط الإلكتروني لفائدة المواطنات والمواطنين الراغبين في الانضمام إلى صفوف الحزب والمساهمة في خدمة الوطن والمجتمع.
+                </p>
+                <div class="w-24 h-1 bg-secondary mx-auto"></div>
+            </div>
+
+            <!-- Registration Information -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Left Column - Information -->
+                <div class="space-y-6">
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-primary mb-4">
+                            استمارة التسجيل تحتوي على المعلومات التالية
+                        </h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <i class="fas fa-user text-primary"></i>
+                                <span>الاسم</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <i class="fas fa-user-tag text-primary"></i>
+                                <span>اللقب</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <i class="fas fa-calendar-alt text-primary"></i>
+                                <span>تاريخ الازدياد</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <i class="fas fa-map-marker-alt text-primary"></i>
+                                <span>مكان الازدياد</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <i class="fas fa-home text-primary"></i>
+                                <span>بلدية الإقامة</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-primary mb-4">
+                            بلديات ولاية الطارف المعتمدة في التسجيل
+                        </h3>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-2">
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">الطارف</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">عين العسل</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">بوڨوس</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">الزيتونة</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">القالة</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">السوارخ</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">رمل السوق</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">العيون</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">بن مهيدي</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">الشط</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">بريحان</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">البسباس</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">العصفور</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">زريزر</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">الذرعان</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">شبيطة مختار</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">شيحاني</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">بوحجار</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">عين الكرمة</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">وادي الزيتون</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">حمام بني صالح</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">بوثلجة</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">بحيرة الطيور</span>
+                            <span class="bg-white px-3 py-2 rounded text-center text-sm">الشافية</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-primary mb-4">
+                            الوثائق المطلوبة
+                        </h3>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start space-x-2 space-x-reverse">
+                                <i class="fas fa-file-pdf text-red-500 mt-1"></i>
+                                <span>نسخة من بطاقة التعريف الوطني بصيغة PDF</span>
+                            </li>
+                            <li class="flex items-start space-x-2 space-x-reverse">
+                                <i class="fas fa-camera text-primary mt-1"></i>
+                                <span>صورة شخصية حديثة</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column - Registration Form -->
+                <div class="bg-white border-2 border-primary rounded-lg p-6">
+                    <h3 class="text-2xl font-bold text-primary mb-6 text-center">
+                        استمارة التسجيل الإلكترونية
+                    </h3>
+                    
+                    <form id="registrationForm" class="space-y-6">
+                        <!-- Name Fields -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="firstName" class="block text-gray-700 mb-2 required">الاسم</label>
+                                <input type="text" 
+                                       id="firstName" 
+                                       name="firstName"
+                                       required
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input focus:outline-none focus:border-primary">
+                            </div>
+                            <div>
+                                <label for="lastName" class="block text-gray-700 mb-2 required">اللقب</label>
+                                <input type="text" 
+                                       id="lastName" 
+                                       name="lastName"
+                                       required
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input focus:outline-none focus:border-primary">
+                            </div>
+                        </div>
+
+                        <!-- Birth Information -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="birthDate" class="block text-gray-700 mb-2 required">تاريخ الازدياد</label>
+                                <input type="date" 
+                                       id="birthDate" 
+                                       name="birthDate"
+                                       required
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input focus:outline-none focus:border-primary">
+                            </div>
+                            <div>
+                                <label for="birthPlace" class="block text-gray-700 mb-2 required">مكان الازدياد</label>
+                                <input type="text" 
+                                       id="birthPlace" 
+                                       name="birthPlace"
+                                       required
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input focus:outline-none focus:border-primary">
+                            </div>
+                        </div>
+
+                        <!-- Municipality Selection -->
+                        <div>
+                            <label for="municipality" class="block text-gray-700 mb-2 required">بلدية الإقامة</label>
+                            <select id="municipality" 
+                                    name="municipality"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input focus:outline-none focus:border-primary">
+                                <option value="">اختر بلدية الإقامة</option>
+                                <option value="الطارف">الطارف</option>
+                                <option value="عين العسل">عين العسل</option>
+                                <option value="بوڨوس">بوڨوس</option>
+                                <option value="الزيتونة">الزيتونة</option>
+                                <option value="القالة">القالة</option>
+                                <option value="السوارخ">السوارخ</option>
+                                <option value="رمل السوق">رمل السوق</option>
+                                <option value="العيون">العيون</option>
+                                <option value="بن مهيدي">بن مهيدي</option>
+                                <option value="الشط">الشط</option>
+                                <option value="بريحان">بريحان</option>
+                                <option value="البسباس">البسباس</option>
+                                <option value="العصفور">العصفور</option>
+                                <option value="زريزر">زريزر</option>
+                                <option value="الذرعان">الذرعان</option>
+                                <option value="شبيطة مختار">شبيطة مختار</option>
+                                <option value="شيحاني">شيحاني</option>
+                                <option value="بوحجار">بوحجار</option>
+                                <option value="عين الكرمة">عين الكرمة</option>
+                                <option value="وادي الزيتون">وادي الزيتون</option>
+                                <option value="حمام بني صالح">حمام بني صالح</option>
+                                <option value="بوثلجة">بوثلجة</option>
+                                <option value="بحيرة الطيور">بحيرة الطيور</option>
+                                <option value="الشافية">الشافية</option>
+                            </select>
+                        </div>
+
+                        <!-- File Uploads -->
+                        <div class="space-y-4">
+                            <div>
+                                <label for="idCard" class="block text-gray-700 mb-2 required">
+                                    نسخة من بطاقة التعريف الوطني (PDF)
+                                </label>
+                                <input type="file" 
+                                       id="idCard" 
+                                       name="idCard"
+                                       accept=".pdf"
+                                       required
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input focus:outline-none focus:border-primary">
+                                <p class="text-sm text-gray-500 mt-1">يجب أن يكون الملف بصيغة PDF</p>
+                            </div>
+
+                            <div>
+                                <label for="photo" class="block text-gray-700 mb-2 required">صورة شخصية</label>
+                                <input type="file" 
+                                       id="photo" 
+                                       name="photo"
+                                       accept="image/*"
+                                       required
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg form-input focus:outline-none focus:border-primary">
+                                <p class="text-sm text-gray-500 mt-1">يجب أن تكون الصورة حديثة وواضحة</p>
+                            </div>
+                        </div>
+
+                        <!-- Terms and Conditions -->
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <div class="flex items-start space-x-2 space-x-reverse">
+                                <input type="checkbox" 
+                                       id="terms" 
+                                       name="terms"
+                                       required
+                                       class="mt-1">
+                                <label for="terms" class="text-gray-700 text-sm">
+                                    أوافق على أن جميع المعلومات المقدمة صحيحة، وتُستعمل حصريًا لأغراض تنظيمية وإدارية متعلقة بالانخراط الحزبي، وذلك طبقًا للتشريعات المعمول بها.
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="text-center">
+                            <button type="submit" 
+                                    class="bg-primary hover:bg-green-800 text-white font-bold py-3 px-8 rounded-lg transition-colors duration-300 transform hover:scale-105">
+                                <i class="fas fa-paper-plane ml-2"></i>
+                                تقديم طلب الانخراط
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Membership Card Preview Section -->
+        <div class="membership-card p-8 mb-8">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl md:text-3xl font-bold text-primary mb-4">
+                    بطاقة الانخراط
+                </h3>
+                <p class="text-gray-600">
+                    بعد الانخراط، سيتم إرسال بطاقة الانخراط إليك عبر البريد الإلكتروني والتي تحتوي على معلومات المسجل وصورته والبلدية المنخرط فيها.
+                </p>
+            </div>
+            
+            <div class="max-w-md mx-auto border-2 border-primary rounded-xl p-6 bg-white shadow-lg">
+                <!-- Card Header with Party Logo and Name -->
+                <div class="flex items-center justify-between mb-6 pb-4 border-b-2 border-primary">
+                    <div class="flex items-center space-x-3 space-x-reverse">
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+                            <img src="https://fln.dz/wp-content/uploads/2022/09/logo-fln.png" 
+                                 alt="شعار حزب جبهة التحرير الوطني" 
+                                 class="w-10 h-10 object-contain">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-primary">حزب جبهة التحرير الوطني</h4>
+                            <p class="text-sm text-gray-600">محافظة الطارف</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-xs text-gray-500">رقم العضوية</div>
+                        <div class="font-bold text-primary">#FLN-2025-001</div>
+                    </div>
+                </div>
+                
+                <!-- Member Information -->
+                <div class="space-y-4 mb-6">
+                    <div class="flex items-center space-x-3 space-x-reverse">
+                        <div class="w-24 h-24 bg-gray-200 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-user text-gray-400 text-4xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <div class="text-sm text-gray-500">الاسم</div>
+                                    <div class="font-bold">[اسم المسجل]</div>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500">اللقب</div>
+                                    <div class="font-bold">[لقب المسجل]</div>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500">تاريخ الازدياد</div>
+                                    <div class="font-bold">[تاريخ الازدياد]</div>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-500">مكان الازدياد</div>
+                                    <div class="font-bold">[مكان الازدياد]</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <div class="text-sm text-gray-500 mb-1">البلدية</div>
+                        <div class="font-bold text-lg text-primary">[البلدية المنخرط فيها]</div>
+                    </div>
+                </div>
+                
+                <!-- Card Footer -->
+                <div class="text-center text-sm text-gray-500 border-t pt-4">
+                    <p>هذه البطاقة صالحة حتى: 31 ديسمبر 2025</p>
+                    <p class="mt-1">سيتم إرسال البطاقة الرقمية إلى بريدك الإلكتروني بعد الموافقة على الطلب</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-6">
+                <button onclick="downloadMembershipCard()" 
+                        class="bg-secondary hover:bg-red-700 text-white font-bold py-3 px-8 rounded-lg transition-colors duration-300">
+                    <i class="fas fa-download ml-2"></i>
+                    تحميل بطاقة الانخراط
+                </button>
+            </div>
+        </div>
+
+        <!-- Important Notice -->
+        <div class="bg-red-50 border-r-4 border-secondary p-6 rounded-lg">
+            <div class="flex items-start space-x-3 space-x-reverse">
+                <i class="fas fa-exclamation-triangle text-secondary text-2xl mt-1"></i>
+                <div>
+                    <h4 class="text-lg font-bold text-gray-800 mb-2">ملاحظة هامة</h4>
+                    <p class="text-gray-700">
+                        يُشترط أن تكون جميع المعلومات المقدمة صحيحة، وتُستعمل حصريًا لأغراض تنظيمية وإدارية متعلقة بالانخراط الحزبي، وذلك طبقًا للتشريعات المعمول بها.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white mt-12">
+        <div class="container mx-auto px-4 py-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Party Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">حزب جبهة التحرير الوطني</h3>
+                    <p class="text-gray-200">محافظة الطارف</p>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">جهات الاتصال</h3>
+                    <div class="space-y-3">
+                        <a href="mailto:eltarffln@gmail.com" 
+                           class="flex items-center space-x-2 space-x-reverse text-gray-200 hover:text-white transition-colors">
+                            <i class="fas fa-envelope"></i>
+                            <span>eltarffln@gmail.com</span>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61561485430400" 
+                           target="_blank"
+                           class="flex items-center space-x-2 space-x-reverse text-gray-200 hover:text-white transition-colors">
+                            <i class="fab fa-facebook"></i>
+                            <span>https://www.facebook.com/profile.php?id=61561485430400</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">عن الحزب</a></li>
+                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">الانخراط الإلكتروني</a></li>
+                        <li><a href="#" class="text-gray-200 hover:text-white transition-colors">الوثائق المطلوبة</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-300">
+                <p>© 2025 حزب جبهة التحرير الوطني - محافظة الطارف. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 p-4">
+        <div class="bg-white rounded-lg max-w-md w-full p-6 transform transition-all duration-300 scale-95">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-check text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">تم استلام طلبك بنجاح!</h3>
+                <p class="text-gray-600 mb-6">
+                    شكرًا لتقديم طلب الانخراط في حزب جبهة التحرير الوطني - محافظة الطارف. سنقوم بمراجعة طلبك والاتصال بك في أقرب وقت ممكن.
+                </p>
+                <button onclick="closeModal()" 
+                        class="bg-primary hover:bg-green-800 text-white font-bold py-2 px-6 rounded-lg transition-colors">
+                    موافق
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Form submission handling
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate form
+            const form = e.target;
+            const formData = new FormData(form);
+            
+            // Check if all required fields are filled
+            let isValid = true;
+            const requiredFields = form.querySelectorAll('[required]');
+            
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    isValid = false;
